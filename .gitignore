@@ -1,0 +1,7 @@
+.DS_Store
+node_modules/
+*.log
+
+# working notes — not part of the site
+SKILLS.md
+linkedin-research.md
